@@ -1,4 +1,4 @@
-# Условия использования ClusterNav
+# Условия использования ClusterNav for BYD
 
 Copyright (c) 2026 [dr-kubat](https://github.com/dr-kubat). Все права защищены.
 
